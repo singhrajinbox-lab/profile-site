@@ -8,8 +8,13 @@ const ext = 'target="_blank" rel="noopener noreferrer"';
 const arrow = '<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg>';
 const chev = '<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const p = c.person, s = c.site;
+// Icons: LinkedIn, GitHub, YouTube are the official marks (Simple Icons, CC0); the rest are Lucide outlines (ISC).
+const ICONS = {"linkedin": "<path fill=\"currentColor\" d=\"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037c-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85c3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.06 2.06 0 0 1-2.063-2.065a2.064 2.064 0 1 1 2.063 2.065m1.782 13.019H3.555V9h3.564zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z\"/>", "github": "<path fill=\"currentColor\" d=\"M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12\"/>", "youtube": "<path fill=\"currentColor\" d=\"M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z\"/>", "mail": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"/><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/></g>", "phone": "<path fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384\"/>", "download": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10l5 5l5-5\"/></g>", "map-pin": "<g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></g>"};
+const ic = (name) => `<svg class="ic ic--${name}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[name]}</svg>`;
+const iconFor = (url = '') => /github\.com/.test(url) ? 'github' : /youtube\.com/.test(url) ? 'youtube' : /linkedin\.com/.test(url) ? 'linkedin' : '';
+const withIcon = (url, label) => { const n = iconFor(url); return (n ? ic(n) : '') + e(label); };
 const download = (cls, label = 'Download resume') =>
-  `<a class="${cls}" href="${e(s.resumeFile)}" download="${e(s.resumeDownloadName)}">${label}${arrow}</a>`;
+  `<a class="${cls}" href="${e(s.resumeFile)}" download="${e(s.resumeDownloadName)}">${ic('download')}${label}</a>`;
 const head = (id, h, muted, extra = '') =>
   `<div class="section-head"><h2 id="${id}-h">${e(h)} <span class="muted">${e(muted)}</span></h2>${extra}</div>`;
 const og = s.url ? `${s.url.replace(/\/$/, '')}/share.jpg` : 'share.jpg';
@@ -103,6 +108,25 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
   /* sections are as tall as their content (owner's choice): no screen-height gaps under short sections */
   main > section:not(.hero), footer.closing { height: auto !important; min-height: 0 !important; display: block; padding: clamp(64px, 8vw, 112px) 0; }
   main > section:not(.hero) > .wrap, footer.closing > .wrap { height: auto !important; }
+  /* icons: brand marks in their own colours, outlines in the text colour */
+  .ic { width: 1.15em; height: 1.15em; flex: none; }
+  .ic--linkedin { color: #0A66C2; } .ic--github { color: #181717; } .ic--youtube { color: #FF0000; }
+  .ic--mail, .ic--phone, .ic--map-pin { color: var(--accent); }
+  .btn--primary .ic--download { color: currentColor; }
+  .contact-rows .rows__name, .footer__address { display: inline-flex; align-items: center; gap: var(--s-2); }
+  .footer__address { font-style: normal; }
+  .footer__address .ic { width: .8em; height: .8em; }
+  @media (max-width: 639px) {
+    footer .rows.contact-rows > li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    footer .rows.contact-rows .rows__value { grid-column: 1; grid-row: 2; justify-self: start; text-align: left; max-width: none; white-space: normal; padding-left: calc(1.15em + var(--s-2)); }
+  }
+  .footer__legal { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); flex-wrap: wrap; }
+  .footer ul.social-icons { display: flex; gap: var(--s-2); list-style: none; margin: 0; padding: 0; }
+  .footer .social-icons a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line);
+                    transition: transform 160ms cubic-bezier(.22,1,.36,1), border-color 160ms ease; }
+  .social-icons .ic { width: 20px; height: 20px; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) { .social-icons a:hover { transform: translateY(-2px); border-color: var(--line-strong); } }
+  .social-icons a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .contact-rows a { color: inherit; overflow-wrap: anywhere; text-align: right; }
   @media (max-width: 639px) { .cols-2 { columns: 1; } }
   @media screen and (prefers-reduced-motion: no-preference) {
@@ -152,7 +176,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
         <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>${e(c.hero.kicker)}</p>
         <h1 id="hero-h">${e(c.hero.headline)}</h1>
         <p class="hero__lead">${e(c.hero.lead)}</p>
-        <div class="btn-row">${download('btn btn--primary')}<a class="btn btn--secondary" href="${e(p.linkedin)}" ${ext}>See LinkedIn profile</a></div>
+        <div class="btn-row">${download('btn btn--primary')}<a class="btn btn--secondary" href="${e(p.linkedin)}" ${ext}>${ic('linkedin')}See LinkedIn profile</a></div>
       </div>
       <div class="hero__media span-6 start-7">
         <img src="${e(s.photo)}-1024.webp" srcset="${e(s.photo)}-480.webp 480w, ${e(s.photo)}-800.webp 800w, ${e(s.photo)}-1024.webp 1024w" sizes="(max-width: 639px) 100vw, 720px" width="1024" height="1024" alt="${e(s.photoAlt)}" style="--ly-pos: 50% 30%" fetchpriority="high" decoding="async" data-source="client" data-subject="portrait">
@@ -228,7 +252,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
           <p><span class="tag">${e(x.tag)}</span></p>
           <h3>${e(x.title)}</h3>
           <p>${e(x.text)}</p>
-          ${x.link ? `<p><a class="link" href="${e(x.link)}" ${ext}>${e(x.linkLabel)}</a></p>` : ''}
+          ${x.link ? `<p><a class="link" href="${e(x.link)}" ${ext}>${withIcon(x.link, x.linkLabel)}</a></p>` : ''}
         </article>`).join('')}
       </div>
     </div>
@@ -241,7 +265,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
         <article class="card span-6 rv">
           <h3>${e(x.title)}</h3>
           <p>${e(x.text)}</p>
-          ${x.link ? `<div class="btn-row"><a class="btn btn--secondary" href="${e(x.link)}" ${ext}>${e(x.linkLabel)}</a></div>` : ''}
+          ${x.link ? `<div class="btn-row"><a class="btn btn--secondary" href="${e(x.link)}" ${ext}>${withIcon(x.link, x.linkLabel)}</a></div>` : ''}
         </article>`).join('')}
       </div>
     </div>
@@ -278,22 +302,27 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
     <div class="closing__links">
       <div class="grid">
         <div class="span-6 stack-4">
-          <address class="footer__address">${e(p.location)}</address>
+          <address class="footer__address">${ic('map-pin')}${e(p.location)}</address>
           <p>${e(c.contact.footerLine)}</p>
         </div>
         <div class="span-6 start-7 stack-4">
           <h3>Contact details</h3>
           <ul class="rows contact-rows">
-            <li><span class="rows__name">Email</span><a class="rows__value link" href="mailto:${e(p.email)}">${e(p.email)}</a></li>
-            <li><span class="rows__name">Phone</span><a class="rows__value link" href="tel:${e(p.phoneLink)}">${e(p.phone)}</a></li>
-            <li><span class="rows__name">LinkedIn</span><a class="rows__value link" href="${e(p.linkedin)}" ${ext}>LinkedIn profile</a></li>
-            <li><span class="rows__name">GitHub</span><a class="rows__value link" href="${e(p.github)}" ${ext}>GitHub profile</a></li>
-            <li><span class="rows__name">YouTube</span><a class="rows__value link" href="${e(p.youtube)}" ${ext}>${e(p.youtubeName)}</a></li>
+            <li><span class="rows__name">${ic('mail')}Email</span><a class="rows__value link" href="mailto:${e(p.email)}">${e(p.email)}</a></li>
+            <li><span class="rows__name">${ic('phone')}Phone</span><a class="rows__value link" href="tel:${e(p.phoneLink)}">${e(p.phone)}</a></li>
+            <li><span class="rows__name">${ic('linkedin')}LinkedIn</span><a class="rows__value link" href="${e(p.linkedin)}" ${ext}>LinkedIn profile</a></li>
+            <li><span class="rows__name">${ic('github')}GitHub</span><a class="rows__value link" href="${e(p.github)}" ${ext}>GitHub profile</a></li>
+            <li><span class="rows__name">${ic('youtube')}YouTube</span><a class="rows__value link" href="${e(p.youtube)}" ${ext}>${e(p.youtubeName)}</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__legal">
         <span>&copy; ${new Date().getFullYear()} ${e(p.name)}</span>
+        <ul class="social-icons">
+          <li><a href="${e(p.linkedin)}" ${ext} aria-label="LinkedIn profile">${ic('linkedin')}</a></li>
+          <li><a href="${e(p.github)}" ${ext} aria-label="GitHub profile">${ic('github')}</a></li>
+          <li><a href="${e(p.youtube)}" ${ext} aria-label="YouTube channel: ${e(p.youtubeName)}">${ic('youtube')}</a></li>
+        </ul>
       </div>
     </div>
   </div>
