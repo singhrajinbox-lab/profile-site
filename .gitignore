@@ -1,0 +1,33 @@
+# Only the files the live website needs are uploaded.
+# Everything else (Word resume, original photo, test screenshots, design notes, unused kit files) stays private on this computer.
+/*
+!/.gitignore
+!/README.md
+!/vercel.json
+!/index.html
+!/build.mjs
+!/content.json
+!/favicon.svg
+!/share.jpg
+
+!/content/
+/content/*
+!/content/resume.pdf
+
+!/assets/
+/assets/*
+!/assets/system.css
+!/assets/system.js
+!/assets/img/
+!/assets/ui/
+/assets/ui/*
+!/assets/ui/cards.css
+!/assets/ui/ui.js
+!/assets/motion/
+/assets/motion/*
+!/assets/motion/motion.css
+!/assets/motion/motion.js
+!/assets/layout/
+/assets/layout/*
+!/assets/layout/layout.css
+!/assets/layout/layout.js

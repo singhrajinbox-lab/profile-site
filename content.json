@@ -1,0 +1,186 @@
+{
+  "site": {
+    "url": "",
+    "title": "Raj Singh: MBA in Finance seeking an investment banking operations role",
+    "description": "Profile and resume of Raj Singh, Pune. MBA in Finance, accounting experience in reconciliations, now in CIBOP training.",
+    "resumeFile": "content/resume.pdf",
+    "resumeDownloadName": "Raj-Singh-Resume.pdf",
+    "photo": "assets/img/raj-singh",
+    "photoAlt": "Portrait of Raj Singh in a checked shirt and glasses"
+  },
+  "person": {
+    "name": "Raj Singh",
+    "location": "Pune, Maharashtra, India",
+    "email": "singhraj.inbox@gmail.com",
+    "phone": "9984119392",
+    "phoneLink": "+919984119392",
+    "linkedin": "https://www.linkedin.com/in/raj-singhmba-a32874254",
+    "github": "https://github.com/singhrajinbox-lab",
+    "youtube": "https://www.youtube.com/@SatyamCommerce",
+    "youtubeName": "Satyam Institute of Commerce"
+  },
+  "hero": {
+    "kicker": "Raj Singh, based in Pune, India",
+    "headline": "MBA in Finance, seeking an investment banking operations role",
+    "lead": "Accountant Executive from 2023 to 2024, running bank and vendor reconciliations in Tally and Excel. Now completing CIBOP training at Imarticus Learning.",
+    "floatLabel": "CIBOP training",
+    "floatValue": "Imarticus Learning",
+    "floatTitle": "Certified Investment Banking Operations Professional"
+  },
+  "about": {
+    "heading": "About me.",
+    "headingMuted": "Finance graduate with hands-on accounts work.",
+    "paragraphs": [
+      "I’m Raj Singh, based in Pune. I completed my MBA in Finance at Savitribai Phule Pune University (2024 to 2026, CGPA 8.27), and I’m now completing the Certified Investment Banking Operations Professional (CIBOP) program at Imarticus Learning.",
+      "Before my MBA, I worked as an Accountant Executive at AKS and Associates in Varanasi. I handled accounts for micro and small businesses, ran regular bank and vendor reconciliations, and maintained ledgers and GST and TDS data in Tally and Excel. I’m looking for an entry-level role in investment banking operations."
+    ],
+    "facts": [
+      { "label": "Target role", "value": "Investment banking operations, entry level" },
+      { "label": "MBA in Finance", "value": "CGPA 8.27" },
+      { "label": "CIBOP training", "value": "Imarticus Learning" },
+      { "label": "Languages", "value": "English and Hindi" }
+    ]
+  },
+  "ibSkills": {
+    "heading": "Investment banking skills.",
+    "headingMuted": "From my CIBOP training.",
+    "note": "These are skills from my CIBOP training at Imarticus Learning, not job experience.",
+    "diagramTitle": "Trade lifecycle, CIBOP learning",
+    "diagramAlt": "Trade lifecycle as taught in CIBOP training: trade execution, trade capture, confirmation, clearing, settlement and reconciliation.",
+    "lifecycle": [
+      { "label": "Execution", "sub": "Step 1", "icon": "ui:arrow-right-left" },
+      { "label": "Trade capture", "sub": "Step 2", "icon": "ui:file-text" },
+      { "label": "Confirmation", "sub": "Step 3", "icon": "ui:mail-check" },
+      { "label": "Clearing", "sub": "Step 4", "icon": "ui:landmark" },
+      { "label": "Settlement", "sub": "Step 5", "icon": "ui:banknote" },
+      { "label": "Reconciliation", "sub": "Step 6", "icon": "ui:list-checks" }
+    ],
+    "skills": [
+      "Trade lifecycle",
+      "Securities and treasury operations",
+      "Settlement and clearing",
+      "Reconciliation",
+      "KYC/AML",
+      "Regulatory compliance",
+      "Risk management",
+      "Wealth and asset management"
+    ]
+  },
+  "competencies": {
+    "heading": "Core competencies.",
+    "headingMuted": "Used in my accounting work.",
+    "items": [
+      "Ledger maintenance",
+      "Bank and vendor reconciliation",
+      "GST and TDS support",
+      "Financial reporting",
+      "MIS reporting",
+      "Data validation"
+    ],
+    "soft": "Analytical thinking, decision-making, business communication, teamwork"
+  },
+  "education": {
+    "heading": "Education.",
+    "headingMuted": "An MBA in Finance and a BCom.",
+    "items": [
+      { "school": "Imarticus Learning", "degree": "Certified Investment Banking Operations Professional (CIBOP)", "dates": "In progress", "status": "" },
+      { "school": "Savitribai Phule Pune University", "degree": "MBA, Finance, CGPA 8.27", "dates": "Jun 2024 to Jun 2026", "status": "" },
+      { "school": "Mahatma Gandhi Kashi Vidyapith University, Varanasi", "degree": "Bachelor of Commerce (BCom)", "dates": "Aug 2020 to May 2023", "status": "" }
+    ]
+  },
+  "work": {
+    "heading": "Work experience.",
+    "headingMuted": "Accounts, research and tutoring.",
+    "items": [
+      {
+        "role": "Accountant Executive",
+        "org": "AKS and Associates, Varanasi",
+        "dates": "Jun 2023 to Jul 2024",
+        "points": [
+          "Handled accounts mainly for micro and small businesses, local and in Gurgaon.",
+          "Ran regular bank and vendor reconciliations to improve financial reporting accuracy.",
+          "Maintained ledgers, purchase and sales registers, and journal entries in Tally and Excel.",
+          "Prepared GST, TDS and income tax return data; organised books of accounts for senior auditors."
+        ]
+      },
+      {
+        "role": "Research Analyst (Digital Marketing)",
+        "org": "Elastik Teams, Pune",
+        "dates": "Jun 2025 to Dec 2025",
+        "points": [
+          "Targeted 42 of the largest US non-profits under the “Dream 42” campaign for a SaaS company.",
+          "Researched pain points; built Ideal Customer Profiles (ICPs) and pitch keywords.",
+          "Ran cold email campaigns; managed the company and founders’ LinkedIn accounts."
+        ]
+      },
+      {
+        "role": "Freelance Online Tutor",
+        "org": "Pune",
+        "dates": "Dec 2025 to present",
+        "points": [
+          "Teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "heading": "3 projects.",
+    "headingMuted": "Research and automation.",
+    "items": [
+      {
+        "title": "Green investment in India (MBA research)",
+        "tag": "Simulated dataset",
+        "text": "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
+        "link": "https://github.com/singhrajinbox-lab/green-investment-project",
+        "linkLabel": "Read the research on GitHub"
+      },
+      {
+        "title": "Email automation agent",
+        "tag": "Client work",
+        "text": "Built for an NLP coach to automate outreach and book meetings with IT-sector clients, using n8n, Instantly and Apollo.io.",
+        "link": "",
+        "linkLabel": ""
+      },
+      {
+        "title": "Customer profiles and AI agents",
+        "tag": "Client work",
+        "text": "Created customer profiles for an Australian company, and built custom GPT and Gemini agents for prompts, email and marketing content.",
+        "link": "",
+        "linkLabel": ""
+      }
+    ]
+  },
+  "teaching": {
+    "heading": "Teaching and content.",
+    "headingMuted": "Tutoring and a YouTube channel.",
+    "items": [
+      { "title": "Content creator, Satyam Institute of Commerce", "text": "I create content for the Satyam Institute of Commerce YouTube channel.", "link": "https://www.youtube.com/@SatyamCommerce", "linkLabel": "Watch the channel" },
+      { "title": "Freelance online tutor", "text": "I teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups.", "link": "", "linkLabel": "" }
+    ]
+  },
+  "tools": {
+    "heading": "Tools, certifications and languages.",
+    "headingMuted": "Accounting and AI tools.",
+    "tools": ["Tally", "MS Excel", "Microsoft Copilot", "Claude AI", "ChatGPT", "Gemini", "n8n", "Instantly", "Apollo.io", "NotebookLM", "Perplexity"],
+    "certifications": [
+      "Streamlining Your Work with Microsoft Copilot",
+      "AI Tools Workshop",
+      "Generative AI: The Evolution of Thoughtful Online Search",
+      "IoT"
+    ],
+    "languages": ["English (fluent)", "Hindi (fluent)"]
+  },
+  "awards": {
+    "heading": "Awards and speaking.",
+    "headingMuted": "Talks on management and AI.",
+    "items": [
+      { "title": "Chief Guest, IBM Chakan Business School", "text": "Lectured on “The Future of Management in the AI Era”." },
+      { "title": "Guest Lecturer, Symbiosis (online distance learning)", "text": "Seven classes on digital marketing and AI, 70 to 80 students per batch." }
+    ]
+  },
+  "contact": {
+    "heading": "Contact me about operations roles",
+    "line": "Email or call me, or download my resume.",
+    "footerLine": "MBA in Finance seeking an entry-level investment banking operations role."
+  }
+}

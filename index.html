@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raj Singh: MBA in Finance seeking an investment banking operations role</title>
+<meta name="description" content="Profile and resume of Raj Singh, Pune. MBA in Finance, accounting experience in reconciliations, now in CIBOP training.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Raj Singh: MBA in Finance seeking an investment banking operations role">
+<meta property="og:description" content="Profile and resume of Raj Singh, Pune. MBA in Finance, accounting experience in reconciliations, now in CIBOP training.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f8fafc">
+<!-- canonical: set "url" in content.json once the site is live -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@85..100,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f8fafc; --p-surface: #eef2f7; --p-ink: #0f172a; --p-muted: #475569;
+  --p-accent: #a16207; --p-accent-ink: #f8fafc; --p-action: #a16207; --p-action-ink: #f8fafc;
+  --p-inv-bg: #0f172a; --p-inv-surface: #1c2437; --p-inv-ink: #f8fafc; --p-inv-muted: #969ba6;
+  --p-inv-accent: #a16207; --p-inv-accent-ink: #f8fafc; --p-inv-action: #a16207; --p-inv-action-ink: #f8fafc;
+  --font-display: "IBM Plex Sans", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --ly-scale: 0.98;
+}
+</style>
+<style>
+  /* page CSS: lists in columns, the training note, the reveal (transform only: text is never hidden) */
+  .cols-2 { columns: 2; column-gap: var(--s-6); padding: 0; margin: 0; list-style: none; }
+  .cols-2 li { break-inside: avoid; padding: var(--s-3) 0; border-top: 1px solid var(--line); font-size: var(--t-body); }
+  .plain-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+  .plain-list li { font-size: var(--t-body); line-height: 1.6; }
+  .points { margin: 0; padding-left: 1.1em; display: grid; gap: var(--s-2); }
+  .points li { font-size: var(--t-body); line-height: 1.6; }
+  .tag { font-size: var(--t-label); font-weight: 600; color: var(--muted); }
+  @media (max-width: 359px) { header.nav .nav__bar > .nav__actions { display: none; } header.nav .nav__bar > .nav__toggle { margin-left: auto !important; } }
+  .points { list-style: disc; }
+  @media (max-width: 639px) {
+    .hero .ly-float { display: none; }
+    .hero__media img { object-position: 50% 22%; }
+    #about .rows li { display: grid; gap: 2px; }
+    #about .rows__value { text-align: left; }
+  }
+  .rows__name small, .rows__value small { display: block; margin-top: 2px; color: var(--muted); font-weight: 400; font-size: var(--t-small); }
+  /* trade lifecycle (CIBOP learning): finished picture by default; plays once when scripts and motion allow */
+  .lc-wrap { margin-top: var(--s-7); }
+  .lc-wrap .t-label { margin: 0 0 var(--s-5); font-family: var(--font-text); }
+  .lc { --lc-n: 6; --lc-step: 560ms; position: relative; }
+  .lc__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s-4); }
+  .lc li { position: relative; padding-top: 56px; display: grid; gap: var(--s-2); }
+  .lc__label { font-size: var(--t-body); line-height: 1.4; color: var(--ink); }
+  .lc__dot { position: absolute; top: 0; left: 0; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+             font-size: var(--t-small); font-weight: 600; color: var(--p-accent-ink); background: var(--accent); z-index: 1; }
+  .lc__track { position: absolute; top: 17px; left: 18px; right: calc((100% - 5 * var(--s-4)) / 6 - 18px); height: 2px; background: color-mix(in oklab, var(--ink) 22%, transparent); }
+  .lc__bar { position: absolute; inset: 0; background: var(--accent); transform-origin: 0 50%; }
+  @media (max-width: 1023px) {
+    .lc__list { grid-template-columns: 1fr; gap: var(--s-5); }
+    .lc li { padding: 6px 0 0 56px; min-height: 36px; }
+    .lc__track { top: 18px; bottom: 18px; left: 17px; right: auto; width: 2px; height: auto; }
+    .lc__bar { transform-origin: 50% 0; }
+  }
+  @media screen and (prefers-reduced-motion: no-preference) {
+    html.lc-js .lc:not(.is-play) .lc__bar { transform: scaleX(0); }
+    html.lc-js .lc:not(.is-play) .lc__dot { opacity: .35; transform: scale(.9); }
+    @media (max-width: 1023px) { html.lc-js .lc:not(.is-play) .lc__bar { transform: scaleY(0); } }
+    .lc.is-play .lc__bar { animation: lc-fill calc(var(--lc-step) * (var(--lc-n) - 1)) cubic-bezier(.45, 0, .25, 1) both; }
+    .lc.is-play .lc__dot { animation: lc-lit 360ms cubic-bezier(.22, 1, .36, 1) both; animation-delay: calc(var(--i) * var(--lc-step)); }
+    @keyframes lc-fill { from { transform: var(--lc-from, scaleX(0)); } to { transform: none; } }
+    @keyframes lc-lit { from { opacity: .35; transform: scale(.9); } to { opacity: 1; transform: none; } }
+    @media (max-width: 1023px) { .lc { --lc-from: scaleY(0); } }
+  }
+  /* sections are as tall as their content (owner's choice): no screen-height gaps under short sections */
+  main > section:not(.hero), footer.closing { height: auto !important; min-height: 0 !important; display: block; padding: clamp(64px, 8vw, 112px) 0; }
+  main > section:not(.hero) > .wrap, footer.closing > .wrap { height: auto !important; }
+  .contact-rows a { color: inherit; overflow-wrap: anywhere; text-align: right; }
+  @media (max-width: 639px) { .cols-2 { columns: 1; } }
+  @media screen and (prefers-reduced-motion: no-preference) {
+    html.rv-js .rv { transition: transform 600ms var(--m-ease-enter, cubic-bezier(.22,1,.36,1)); }
+    html.rv-js .rv:not(.is-in) { transform: translateY(16px); }
+  }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body>
+<!-- type: service (a personal profile: recruiters hire the owner)
+     deal: hero split (film dealt first, no film), nav nav-mega, close close-type, footer footer-visit (adapted: city and contacts),
+     rhythm dark-band (the CIBOP section), buttons tonal, mark dots, grounds none (kind other)
+     palette: the owner's direction A via start.mjs brand (navy #0F172A, gold #A16207); type plex
+     moments: pinned-chapters dealt, left out (holds the screen; recruiters skim); the one animated piece is the
+     trade-lifecycle diagram the owner asked for. GENERATED by build.mjs from content.json: do not edit by hand. -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Raj Singh</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#skills">Skills <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3"><p class="t-label">Skills</p><a href="#skills">Investment banking<span>From CIBOP training</span></a><a href="#competencies">Core competencies<span>From accounting work</span></a><a href="#tools">Tools and languages<span>Tally, Excel and AI tools</span></a></div>
+            <div class="menu-col span-3"><p class="t-label">Background</p><a href="#education">Education<span>MBA in Finance, BCom</span></a><a href="#awards">Awards and speaking<span>Guest lectures on AI</span></a><a href="#teaching">Teaching and content<span>Tutoring and YouTube</span></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+      <div class="nav__item"><a class="nav__link" href="#projects">Projects</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="content/resume.pdf" download="Raj-Singh-Resume.pdf">Download resume<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Raj Singh, based in Pune, India</p>
+        <h1 id="hero-h">MBA in Finance, seeking an investment banking operations role</h1>
+        <p class="hero__lead">Accountant Executive from 2023 to 2024, running bank and vendor reconciliations in Tally and Excel. Now completing CIBOP training at Imarticus Learning.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="content/resume.pdf" download="Raj-Singh-Resume.pdf">Download resume<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="https://www.linkedin.com/in/raj-singhmba-a32874254" target="_blank" rel="noopener noreferrer">See LinkedIn profile</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="assets/img/raj-singh-1024.webp" srcset="assets/img/raj-singh-480.webp 480w, assets/img/raj-singh-800.webp 800w, assets/img/raj-singh-1024.webp 1024w" sizes="(max-width: 639px) 100vw, 720px" width="1024" height="1024" alt="Portrait of Raj Singh in a checked shirt and glasses" style="--ly-pos: 50% 30%" fetchpriority="high" decoding="async" data-source="client" data-subject="portrait">
+        <div class="ly-float">
+          <div class="ly-float__row"><span class="ly-live">CIBOP training</span><span>Imarticus Learning</span></div>
+          <div class="ly-float__title">Certified Investment Banking Operations Professional</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap grid">
+      <div class="span-6">
+        <div class="section-head"><h2 id="about-h">About me. <span class="muted">Finance graduate with hands-on accounts work.</span></h2></div>
+        <div class="stack-4"><p class="measure">I’m Raj Singh, based in Pune. I completed my MBA in Finance at Savitribai Phule Pune University (2024 to 2026, CGPA 8.27), and I’m now completing the Certified Investment Banking Operations Professional (CIBOP) program at Imarticus Learning.</p><p class="measure">Before my MBA, I worked as an Accountant Executive at AKS and Associates in Varanasi. I handled accounts for micro and small businesses, ran regular bank and vendor reconciliations, and maintained ledgers and GST and TDS data in Tally and Excel. I’m looking for an entry-level role in investment banking operations.</p></div>
+      </div>
+      <div class="span-6 start-7">
+        <ul class="rows"><li><span class="rows__name">Target role</span><span class="rows__value">Investment banking operations, entry level</span></li><li><span class="rows__name">MBA in Finance</span><span class="rows__value">CGPA 8.27</span></li><li><span class="rows__name">CIBOP training</span><span class="rows__value">Imarticus Learning</span></li><li><span class="rows__name">Languages</span><span class="rows__value">English and Hindi</span></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="skills-h">Investment banking skills. <span class="muted">From my CIBOP training.</span></h2><p>These are skills from my CIBOP training at Imarticus Learning, not job experience.</p></div>
+      <ul class="cols-2"><li>Trade lifecycle</li><li>Securities and treasury operations</li><li>Settlement and clearing</li><li>Reconciliation</li><li>KYC/AML</li><li>Regulatory compliance</li><li>Risk management</li><li>Wealth and asset management</li></ul>
+      <div class="lc-wrap">
+        <h3 class="t-label">Trade lifecycle, CIBOP learning</h3>
+        <div class="lc">
+          <span class="lc__track" aria-hidden="true"><span class="lc__bar"></span></span>
+          <ol class="lc__list" aria-label="Trade lifecycle as taught in CIBOP training: trade execution, trade capture, confirmation, clearing, settlement and reconciliation.">
+          <li style="--i:0"><span class="lc__dot" aria-hidden="true">1</span><span class="lc__label">Execution</span></li><li style="--i:1"><span class="lc__dot" aria-hidden="true">2</span><span class="lc__label">Trade capture</span></li><li style="--i:2"><span class="lc__dot" aria-hidden="true">3</span><span class="lc__label">Confirmation</span></li><li style="--i:3"><span class="lc__dot" aria-hidden="true">4</span><span class="lc__label">Clearing</span></li><li style="--i:4"><span class="lc__dot" aria-hidden="true">5</span><span class="lc__label">Settlement</span></li><li style="--i:5"><span class="lc__dot" aria-hidden="true">6</span><span class="lc__label">Reconciliation</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="competencies" aria-labelledby="competencies-h">
+    <div class="wrap grid">
+      <div class="span-5"><div class="section-head"><h2 id="competencies-h">Core competencies. <span class="muted">Used in my accounting work.</span></h2><p>Soft skills: Analytical thinking, decision-making, business communication, teamwork.</p></div></div>
+      <div class="span-6 start-7"><ul class="rows"><li><span class="rows__name">Ledger maintenance</span></li><li><span class="rows__name">Bank and vendor reconciliation</span></li><li><span class="rows__name">GST and TDS support</span></li><li><span class="rows__name">Financial reporting</span></li><li><span class="rows__name">MIS reporting</span></li><li><span class="rows__name">Data validation</span></li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="education-h">Education. <span class="muted">An MBA in Finance and a BCom.</span></h2></div>
+      <ul class="rows"><li><span class="rows__name">Imarticus Learning<small>Certified Investment Banking Operations Professional (CIBOP)</small></span><span class="rows__value">In progress</span></li><li><span class="rows__name">Savitribai Phule Pune University<small>MBA, Finance, CGPA 8.27</small></span><span class="rows__value">Jun 2024 to Jun 2026</span></li><li><span class="rows__name">Mahatma Gandhi Kashi Vidyapith University, Varanasi<small>Bachelor of Commerce (BCom)</small></span><span class="rows__value">Aug 2020 to May 2023</span></li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="experience-h">Work experience. <span class="muted">Accounts, research and tutoring.</span></h2></div>
+      <div class="grid">
+        <article class="card span-4 rv">
+          <p class="t-label muted">Jun 2023 to Jul 2024</p>
+          <h3>Accountant Executive</h3>
+          <p class="muted">AKS and Associates, Varanasi</p>
+          <ul class="points"><li>Handled accounts mainly for micro and small businesses, local and in Gurgaon.</li><li>Ran regular bank and vendor reconciliations to improve financial reporting accuracy.</li><li>Maintained ledgers, purchase and sales registers, and journal entries in Tally and Excel.</li><li>Prepared GST, TDS and income tax return data; organised books of accounts for senior auditors.</li></ul>
+        </article>
+        <article class="card span-4 rv">
+          <p class="t-label muted">Jun 2025 to Dec 2025</p>
+          <h3>Research Analyst (Digital Marketing)</h3>
+          <p class="muted">Elastik Teams, Pune</p>
+          <ul class="points"><li>Targeted 42 of the largest US non-profits under the “Dream 42” campaign for a SaaS company.</li><li>Researched pain points; built Ideal Customer Profiles (ICPs) and pitch keywords.</li><li>Ran cold email campaigns; managed the company and founders’ LinkedIn accounts.</li></ul>
+        </article>
+        <article class="card span-4 rv">
+          <p class="t-label muted">Dec 2025 to present</p>
+          <h3>Freelance Online Tutor</h3>
+          <p class="muted">Pune</p>
+          <ul class="points"><li>Teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups.</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="projects-h">3 projects. <span class="muted">Research and automation.</span></h2></div>
+      <div class="grid">
+        <article class="card span-4 rv">
+          <p><span class="tag">Simulated dataset</span></p>
+          <h3>Green investment in India (MBA research)</h3>
+          <p>Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).</p>
+          <p><a class="link" href="https://github.com/singhrajinbox-lab/green-investment-project" target="_blank" rel="noopener noreferrer">Read the research on GitHub</a></p>
+        </article>
+        <article class="card span-4 rv">
+          <p><span class="tag">Client work</span></p>
+          <h3>Email automation agent</h3>
+          <p>Built for an NLP coach to automate outreach and book meetings with IT-sector clients, using n8n, Instantly and Apollo.io.</p>
+          
+        </article>
+        <article class="card span-4 rv">
+          <p><span class="tag">Client work</span></p>
+          <h3>Customer profiles and AI agents</h3>
+          <p>Created customer profiles for an Australian company, and built custom GPT and Gemini agents for prompts, email and marketing content.</p>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="teaching" aria-labelledby="teaching-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="teaching-h">Teaching and content. <span class="muted">Tutoring and a YouTube channel.</span></h2></div>
+      <div class="grid">
+        <article class="card span-6 rv">
+          <h3>Content creator, Satyam Institute of Commerce</h3>
+          <p>I create content for the Satyam Institute of Commerce YouTube channel.</p>
+          <div class="btn-row"><a class="btn btn--secondary" href="https://www.youtube.com/@SatyamCommerce" target="_blank" rel="noopener noreferrer">Watch the channel</a></div>
+        </article>
+        <article class="card span-6 rv">
+          <h3>Freelance online tutor</h3>
+          <p>I teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups.</p>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools" aria-labelledby="tools-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="tools-h">Tools, certifications and languages. <span class="muted">Accounting and AI tools.</span></h2></div>
+      <div class="grid">
+        <article class="card span-4"><h3>Accounting and AI tools</h3><ul class="plain-list"><li>Tally</li><li>MS Excel</li><li>Microsoft Copilot</li><li>Claude AI</li><li>ChatGPT</li><li>Gemini</li><li>n8n</li><li>Instantly</li><li>Apollo.io</li><li>NotebookLM</li><li>Perplexity</li></ul></article>
+        <article class="card span-4"><h3>4 certifications</h3><ul class="plain-list"><li>Streamlining Your Work with Microsoft Copilot</li><li>AI Tools Workshop</li><li>Generative AI: The Evolution of Thoughtful Online Search</li><li>IoT</li></ul></article>
+        <article class="card span-4"><h3>2 languages</h3><ul class="plain-list"><li>English (fluent)</li><li>Hindi (fluent)</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="awards" aria-labelledby="awards-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="awards-h">Awards and speaking. <span class="muted">Talks on management and AI.</span></h2></div>
+      <ul class="rows"><li><span class="rows__name">Chief Guest, IBM Chakan Business School<small>Lectured on “The Future of Management in the AI Era”.</small></span></li><li><span class="rows__name">Guest Lecturer, Symbiosis (online distance learning)<small>Seven classes on digital marketing and AI, 70 to 80 students per batch.</small></span></li></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Contact me about operations roles</h2>
+        <p>Email or call me, or download my resume.</p>
+      </div>
+      <div class="btn-row"><a class="btn btn--primary" href="content/resume.pdf" download="Raj-Singh-Resume.pdf">Download resume<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Pune, Maharashtra, India</address>
+          <p>MBA in Finance seeking an entry-level investment banking operations role.</p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Contact details</h3>
+          <ul class="rows contact-rows">
+            <li><span class="rows__name">Email</span><a class="rows__value link" href="mailto:singhraj.inbox@gmail.com">singhraj.inbox@gmail.com</a></li>
+            <li><span class="rows__name">Phone</span><a class="rows__value link" href="tel:+919984119392">9984119392</a></li>
+            <li><span class="rows__name">LinkedIn</span><a class="rows__value link" href="https://www.linkedin.com/in/raj-singhmba-a32874254" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
+            <li><span class="rows__name">GitHub</span><a class="rows__value link" href="https://github.com/singhrajinbox-lab" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
+            <li><span class="rows__name">YouTube</span><a class="rows__value link" href="https://www.youtube.com/@SatyamCommerce" target="_blank" rel="noopener noreferrer">Satyam Institute of Commerce</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Raj Singh</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // gentle reveal: cards slide 16px into place when they reach the screen; text is visible the whole time
+  (() => {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.documentElement.classList.add('rv-js');
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('is-in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.documentElement.classList.add('lc-js');
+    const lc = document.querySelector('.lc');
+    if (lc) { const io2 = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { lc.classList.add('is-play'); io2.disconnect(); } }), { threshold: 0.5 }); io2.observe(lc); }
+    document.querySelectorAll('.rv').forEach(el => { const r = el.getBoundingClientRect(); if (r.top < innerHeight) el.classList.add('is-in'); else io.observe(el); });
+  })();
+</script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
