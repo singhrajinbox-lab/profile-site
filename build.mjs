@@ -251,7 +251,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
         <article class="card span-4 rv">
           <p><span class="tag">${e(x.tag)}</span></p>
           <h3>${e(x.title)}</h3>
-          <p>${e(x.text)}</p>
+          ${x.points ? `<ul class="points">${x.points.map(t => `<li>${e(t)}</li>`).join('')}</ul>` : `<p>${e(x.text)}</p>`}
           ${x.link ? `<p><a class="link" href="${e(x.link)}" ${ext}>${withIcon(x.link, x.linkLabel)}</a></p>` : ''}
         </article>`).join('')}
       </div>
@@ -297,7 +297,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
         <h2 id="close-h">${e(c.contact.heading)}</h2>
         <p>${e(c.contact.line)}</p>
       </div>
-      <div class="btn-row">${download('btn btn--primary')}</div>
+      <div class="btn-row">${download('btn btn--primary')}<a class="btn btn--secondary" href="${e(s.resumeDesignedFile)}" download="${e(s.resumeDesignedDownloadName)}">${ic('download')}Download resume with photo</a></div>
     </div>
     <div class="closing__links">
       <div class="grid">

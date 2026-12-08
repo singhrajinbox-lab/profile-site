@@ -6,7 +6,9 @@
     "resumeFile": "content/resume.pdf",
     "resumeDownloadName": "Raj-Singh-Resume.pdf",
     "photo": "assets/img/raj-singh",
-    "photoAlt": "Portrait of Raj Singh in a checked shirt and glasses"
+    "photoAlt": "Portrait of Raj Singh in a checked shirt and glasses",
+    "resumeDesignedFile": "content/resume-designed.pdf",
+    "resumeDesignedDownloadName": "Raj-Singh-Resume-Designed.pdf"
   },
   "person": {
     "name": "Raj Singh",
@@ -32,13 +34,25 @@
     "headingMuted": "Finance graduate with hands-on accounts work.",
     "paragraphs": [
       "I’m Raj Singh, based in Pune. I completed my MBA in Finance at Savitribai Phule Pune University (2024 to 2026, CGPA 8.27), and I’m now completing the Certified Investment Banking Operations Professional (CIBOP) program at Imarticus Learning.",
-      "Before my MBA, I worked as an Accountant Executive at AKS and Associates in Varanasi. I handled accounts for micro and small businesses, ran regular bank and vendor reconciliations, and maintained ledgers and GST and TDS data in Tally and Excel. I’m looking for an entry-level role in investment banking operations."
+      "Before my MBA, I worked as an Accountant Executive at AKS and Associates in Varanasi. I handled accounts for micro and small businesses, ran regular bank and vendor reconciliations, and maintained ledgers and GST and TDS data in Tally and Excel. I’ve also been a guest lecturer at Symbiosis and IBM Chakan Business School. I’m looking for an entry-level role in investment banking operations."
     ],
     "facts": [
-      { "label": "Target role", "value": "Investment banking operations, entry level" },
-      { "label": "MBA in Finance", "value": "CGPA 8.27" },
-      { "label": "CIBOP training", "value": "Imarticus Learning" },
-      { "label": "Languages", "value": "English and Hindi" }
+      {
+        "label": "Target role",
+        "value": "Investment banking operations, entry level"
+      },
+      {
+        "label": "MBA in Finance",
+        "value": "CGPA 8.27"
+      },
+      {
+        "label": "CIBOP training",
+        "value": "Imarticus Learning"
+      },
+      {
+        "label": "Languages",
+        "value": "English and Hindi"
+      }
     ]
   },
   "ibSkills": {
@@ -48,12 +62,36 @@
     "diagramTitle": "Trade lifecycle, CIBOP learning",
     "diagramAlt": "Trade lifecycle as taught in CIBOP training: trade execution, trade capture, confirmation, clearing, settlement and reconciliation.",
     "lifecycle": [
-      { "label": "Execution", "sub": "Step 1", "icon": "ui:arrow-right-left" },
-      { "label": "Trade capture", "sub": "Step 2", "icon": "ui:file-text" },
-      { "label": "Confirmation", "sub": "Step 3", "icon": "ui:mail-check" },
-      { "label": "Clearing", "sub": "Step 4", "icon": "ui:landmark" },
-      { "label": "Settlement", "sub": "Step 5", "icon": "ui:banknote" },
-      { "label": "Reconciliation", "sub": "Step 6", "icon": "ui:list-checks" }
+      {
+        "label": "Execution",
+        "sub": "Step 1",
+        "icon": "ui:arrow-right-left"
+      },
+      {
+        "label": "Trade capture",
+        "sub": "Step 2",
+        "icon": "ui:file-text"
+      },
+      {
+        "label": "Confirmation",
+        "sub": "Step 3",
+        "icon": "ui:mail-check"
+      },
+      {
+        "label": "Clearing",
+        "sub": "Step 4",
+        "icon": "ui:landmark"
+      },
+      {
+        "label": "Settlement",
+        "sub": "Step 5",
+        "icon": "ui:banknote"
+      },
+      {
+        "label": "Reconciliation",
+        "sub": "Step 6",
+        "icon": "ui:list-checks"
+      }
     ],
     "skills": [
       "Trade lifecycle",
@@ -83,9 +121,24 @@
     "heading": "Education.",
     "headingMuted": "An MBA in Finance and a BCom.",
     "items": [
-      { "school": "Imarticus Learning", "degree": "Certified Investment Banking Operations Professional (CIBOP)", "dates": "In progress", "status": "" },
-      { "school": "Savitribai Phule Pune University", "degree": "MBA, Finance, CGPA 8.27", "dates": "Jun 2024 to Jun 2026", "status": "" },
-      { "school": "Mahatma Gandhi Kashi Vidyapith University, Varanasi", "degree": "Bachelor of Commerce (BCom)", "dates": "Aug 2020 to May 2023", "status": "" }
+      {
+        "school": "Imarticus Learning",
+        "degree": "Certified Investment Banking Operations Professional (CIBOP)",
+        "dates": "In progress",
+        "status": ""
+      },
+      {
+        "school": "Savitribai Phule Pune University",
+        "degree": "MBA, Finance, CGPA 8.27",
+        "dates": "Jun 2024 to Jun 2026",
+        "status": ""
+      },
+      {
+        "school": "Mahatma Gandhi Kashi Vidyapith University, Varanasi",
+        "degree": "Bachelor of Commerce (BCom)",
+        "dates": "Aug 2020 to May 2023",
+        "status": ""
+      }
     ]
   },
   "work": {
@@ -118,7 +171,7 @@
         "org": "Pune",
         "dates": "Dec 2025 to present",
         "points": [
-          "Teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups."
+          "Teach finance, marketing and management to BCom, BBA and MBA students, one-to-one and in groups."
         ]
       }
     ]
@@ -130,23 +183,35 @@
       {
         "title": "Green investment in India (MBA research)",
         "tag": "Simulated dataset",
-        "text": "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
         "link": "https://github.com/singhrajinbox-lab/green-investment-project",
-        "linkLabel": "Read the research on GitHub"
+        "linkLabel": "Read the research on GitHub",
+        "points": [
+          "Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.",
+          "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
+          "Recommended simpler disclosures and standard green labelling to close the awareness gap."
+        ]
       },
       {
         "title": "Email automation agent",
         "tag": "Client work",
-        "text": "Built for an NLP coach to automate outreach and book meetings with IT-sector clients, using n8n, Instantly and Apollo.io.",
         "link": "",
-        "linkLabel": ""
+        "linkLabel": "",
+        "points": [
+          "Built an AI agent for an NLP coach to automate outreach and book meetings with IT-sector clients.",
+          "Linked Apollo.io and Instantly through n8n, with Claude AI and ChatGPT supporting the content.",
+          "Used NotebookLM and Perplexity Deep Research for background research."
+        ]
       },
       {
         "title": "Customer profiles and AI agents",
         "tag": "Client work",
-        "text": "Created customer profiles for an Australian company, and built custom GPT and Gemini agents for prompts, email and marketing content.",
         "link": "",
-        "linkLabel": ""
+        "linkLabel": "",
+        "points": [
+          "Created Ideal Customer Profiles for an Australian company to support better-matched pitches.",
+          "Built custom GPT and Gemini agents for prompts, email writing and marketing content.",
+          "Applied prompt engineering to keep agent outputs consistent and ready to use."
+        ]
       }
     ]
   },
@@ -154,28 +219,59 @@
     "heading": "Teaching and content.",
     "headingMuted": "Tutoring and a YouTube channel.",
     "items": [
-      { "title": "Content creator, Satyam Institute of Commerce", "text": "I create content for the Satyam Institute of Commerce YouTube channel.", "link": "https://www.youtube.com/@SatyamCommerce", "linkLabel": "Watch the channel" },
-      { "title": "Freelance online tutor", "text": "I teach finance, marketing and management to BCom, BBA and MBA students, one to one and in groups.", "link": "", "linkLabel": "" }
+      {
+        "title": "Content creator, Satyam Institute of Commerce",
+        "text": "I create content for the Satyam Institute of Commerce YouTube channel, and post on LinkedIn 3 times a week about CIBOP, AI in finance and classroom lessons.",
+        "link": "https://www.youtube.com/@SatyamCommerce",
+        "linkLabel": "Watch the channel"
+      },
+      {
+        "title": "Freelance online tutor",
+        "text": "I teach finance, marketing and management to BCom, BBA and MBA students, one-to-one and in groups.",
+        "link": "",
+        "linkLabel": ""
+      }
     ]
   },
   "tools": {
     "heading": "Tools, certifications and languages.",
     "headingMuted": "Accounting and AI tools.",
-    "tools": ["Tally", "MS Excel", "Microsoft Copilot", "Claude AI", "ChatGPT", "Gemini", "n8n", "Instantly", "Apollo.io", "NotebookLM", "Perplexity"],
+    "tools": [
+      "Tally",
+      "MS Excel",
+      "Microsoft Copilot",
+      "Claude AI",
+      "ChatGPT",
+      "Gemini",
+      "n8n",
+      "Instantly",
+      "Apollo.io",
+      "NotebookLM",
+      "Perplexity"
+    ],
     "certifications": [
       "Streamlining Your Work with Microsoft Copilot",
       "AI Tools Workshop",
       "Generative AI: The Evolution of Thoughtful Online Search",
       "IoT"
     ],
-    "languages": ["English (fluent)", "Hindi (fluent)"]
+    "languages": [
+      "English (fluent)",
+      "Hindi (fluent)"
+    ]
   },
   "awards": {
     "heading": "Awards and speaking.",
     "headingMuted": "Talks on management and AI.",
     "items": [
-      { "title": "Chief Guest, IBM Chakan Business School", "text": "Lectured on “The Future of Management in the AI Era”." },
-      { "title": "Guest Lecturer, Symbiosis (online distance learning)", "text": "Seven classes on digital marketing and AI, 70 to 80 students per batch." }
+      {
+        "title": "Chief Guest, IBM Chakan Business School",
+        "text": "Lectured on “The Future of Management in the AI Era”."
+      },
+      {
+        "title": "Guest Lecturer, Symbiosis (online distance learning)",
+        "text": "Seven classes on digital marketing and AI, 70 to 80 students per batch."
+      }
     ]
   },
   "contact": {
