@@ -194,8 +194,8 @@
       {
         "title": "Mastercard: The Invisible Empire (case study)",
         "tag": "Business case study",
-        "link": "content/mastercard-case-study.pdf",
-        "linkLabel": "Read the case study (PDF)",
+        "link": "https://github.com/singhrajinbox-lab/mastercard-case-study",
+        "linkLabel": "See the case study and slides on GitHub",
         "points": [
           "Analysed how Mastercard earns $32.8B a year without owning a bank, using the four-party payment network model.",
           "Broke down 2025 revenue: 59% payment network, 41% value-added services, and a 46% net margin.",
