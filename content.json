@@ -177,8 +177,8 @@
     ]
   },
   "projects": {
-    "heading": "3 projects.",
-    "headingMuted": "Research and automation.",
+    "heading": "4 projects.",
+    "headingMuted": "Research, case studies and automation.",
     "items": [
       {
         "title": "Green investment in India (MBA research)",
@@ -189,6 +189,17 @@
           "Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.",
           "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
           "Recommended simpler disclosures and standard green labelling to close the awareness gap."
+        ]
+      },
+      {
+        "title": "Mastercard: The Invisible Empire (case study)",
+        "tag": "Business case study",
+        "link": "content/mastercard-case-study.pdf",
+        "linkLabel": "Read the case study (PDF)",
+        "points": [
+          "Analysed how Mastercard earns $32.8B a year without owning a bank, using the four-party payment network model.",
+          "Broke down 2025 revenue: 59% payment network, 41% value-added services, and a 46% net margin.",
+          "Mapped transaction flow, security layers and strategic risks such as fee regulation and UPI-style real-time payments."
         ]
       },
       {
