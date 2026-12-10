@@ -177,7 +177,7 @@
     ]
   },
   "projects": {
-    "heading": "4 projects.",
+    "heading": "5 projects.",
     "headingMuted": "Research, case studies and automation.",
     "items": [
       {
@@ -200,6 +200,17 @@
           "Analysed how Mastercard earns $32.8B a year without owning a bank, using the four-party payment network model.",
           "Broke down 2025 revenue: 59% payment network, 41% value-added services, and a 46% net margin.",
           "Mapped transaction flow, security layers and strategic risks such as fee regulation and UPI-style real-time payments."
+        ]
+      },
+      {
+        "title": "JPMorgan: Built in the Storm (case study)",
+        "tag": "MBA case study",
+        "link": "https://github.com/singhrajinbox-lab/jpmorgan-case-study",
+        "linkLabel": "See the case study and slides on GitHub",
+        "points": [
+          "Analysed how JPMorgan stayed profitable through 2008 while running at 13x leverage against Bear Stearns’ 33x.",
+          "Broke down the Bear Stearns and Washington Mutual deals, including how JPMorgan valued WaMu at $4B and paid $1.9B.",
+          "Drew lessons for Indian banks from IL&FS, the Yes Bank rescue and HDFC Bank’s 19.7% capital buffer."
         ]
       },
       {
