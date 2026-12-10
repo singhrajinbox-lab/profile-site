@@ -72,6 +72,9 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
   .card__cover { display: block; width: calc(100% + 2 * var(--c-pad, 24px)); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: calc(-1 * var(--c-pad, 24px)) calc(-1 * var(--c-pad, 24px)) var(--s-4, 16px); border-radius: var(--c-r, 20px) var(--c-r, 20px) 0 0; border-bottom: 1px solid var(--line); }
   @media (max-width: 359px) { header.nav .nav__bar > .nav__actions { display: none; } header.nav .nav__bar > .nav__toggle { margin-left: auto !important; } }
   .points { list-style: disc; }
+  .intro-video { margin: var(--s-6, 32px) 0 0; }
+  .intro-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0f172a; border-radius: var(--c-r, 20px); border: 1px solid var(--line); box-shadow: 0 18px 48px -24px rgba(15, 23, 42, .45); }
+  .intro-video__lead { margin-top: var(--s-3, 12px); color: var(--muted); }
   @media (max-width: 639px) {
     .hero .ly-float { display: none; }
     .hero__media img { object-position: 50% 22%; }
@@ -149,6 +152,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
     <a class="skip-link" href="#top">Skip to content</a>
     <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>${e(p.name)}</a>
     <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#intro-video">Video</a></div>
       <div class="nav__item"><a class="nav__link" href="#about">About</a></div>
       <div class="nav__item">
         <a class="nav__link" href="#skills">Skills ${chev}</a>
@@ -187,6 +191,19 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
         </div>
       </div>
     </div></div>
+  </section>
+
+  <section class="section" id="intro-video" aria-labelledby="intro-video-h">
+    <div class="wrap">
+      ${head('intro-video', c.video.heading, c.video.headingMuted, `<p class="tag">Video · ${e(c.video.duration)}</p>`)}
+      <p class="measure intro-video__lead">${e(c.video.lead)}</p>
+      <figure class="intro-video">
+        <video controls playsinline preload="none" poster="${e(c.video.poster)}" width="1600" height="900" aria-label="${e(c.video.alt)}">
+          <source src="${e(c.video.file)}" type="video/mp4">
+          <a href="${e(c.video.file)}">Watch the video introduction</a>
+        </video>
+      </figure>
+    </div>
   </section>
 
   <section class="section" id="about" aria-labelledby="about-h">
