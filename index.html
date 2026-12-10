@@ -47,6 +47,7 @@
   .points { margin: 0; padding-left: 1.1em; display: grid; gap: var(--s-2); }
   .points li { font-size: var(--t-body); line-height: 1.6; }
   .tag { font-size: var(--t-label); font-weight: 600; color: var(--muted); }
+  .card__cover { display: block; width: calc(100% + 2 * var(--c-pad, 24px)); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: calc(-1 * var(--c-pad, 24px)) calc(-1 * var(--c-pad, 24px)) var(--s-4, 16px); border-radius: var(--c-r, 20px) var(--c-r, 20px) 0 0; border-bottom: 1px solid var(--line); }
   @media (max-width: 359px) { header.nav .nav__bar > .nav__actions { display: none; } header.nav .nav__bar > .nav__toggle { margin-left: auto !important; } }
   .points { list-style: disc; }
   @media (max-width: 639px) {
@@ -239,36 +240,42 @@
       <div class="section-head"><h2 id="projects-h">6 projects. <span class="muted">Research, case studies and automation.</span></h2></div>
       <div class="grid">
         <article class="card span-4 rv">
-          <p><span class="tag">Simulated dataset</span></p>
-          <h3>Green investment in India (MBA research)</h3>
-          <ul class="points"><li>Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.</li><li>Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).</li><li>Recommended simpler disclosures and standard green labelling to close the awareness gap.</li></ul>
-          <p><a class="link" href="https://github.com/singhrajinbox-lab/green-investment-project" target="_blank" rel="noopener noreferrer"><svg class="ic ic--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Read the research on GitHub</a></p>
-        </article>
-        <article class="card span-4 rv">
+          <img class="card__cover" src="assets/img/case-mastercard.webp" alt="Cover slide of the Mastercard case study, The Invisible Empire" width="960" height="540" loading="lazy" decoding="async">
           <p><span class="tag">Business case study</span></p>
           <h3>Mastercard: The Invisible Empire (case study)</h3>
           <ul class="points"><li>Analysed how Mastercard earns $32.8B a year without owning a bank, using the four-party payment network model.</li><li>Broke down 2025 revenue: 59% payment network, 41% value-added services, and a 46% net margin.</li><li>Mapped transaction flow, security layers and strategic risks such as fee regulation and UPI-style real-time payments.</li></ul>
           <p><a class="link" href="https://github.com/singhrajinbox-lab/mastercard-case-study" target="_blank" rel="noopener noreferrer"><svg class="ic ic--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>See the case study and slides on GitHub</a></p>
         </article>
         <article class="card span-4 rv">
+          <img class="card__cover" src="assets/img/case-jpmorgan.webp" alt="Cover slide of the JPMorgan case study, Built in the Storm, over the Manhattan skyline" width="960" height="540" loading="lazy" decoding="async">
           <p><span class="tag">MBA case study</span></p>
           <h3>JPMorgan: Built in the Storm (case study)</h3>
           <ul class="points"><li>Analysed how JPMorgan stayed profitable through 2008 while running at 13x leverage against Bear Stearns’ 33x.</li><li>Broke down the Bear Stearns and Washington Mutual deals, including how JPMorgan valued WaMu at $4B and paid $1.9B.</li><li>Drew lessons for Indian banks from IL&amp;FS, the Yes Bank rescue and HDFC Bank’s 19.7% capital buffer.</li></ul>
           <p><a class="link" href="https://github.com/singhrajinbox-lab/jpmorgan-case-study" target="_blank" rel="noopener noreferrer"><svg class="ic ic--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>See the case study and slides on GitHub</a></p>
         </article>
         <article class="card span-4 rv">
+          <img class="card__cover" src="assets/img/case-hul-minimalist.webp" alt="Cover slide of the HUL and Minimalist case study, A Maximalist Bet on Minimalist" width="960" height="540" loading="lazy" decoding="async">
           <p><span class="tag">MBA case study</span></p>
           <h3>HUL × Minimalist: A Maximalist Bet (case study)</h3>
           <ul class="points"><li>Analysed why HUL paid ₹2,955 crore for 90.5% of D2C skincare brand Minimalist, about 8.5× its FY24 revenue.</li><li>Traced Minimalist’s growth from ₹184 crore to ₹690 crore in three years and HUL’s decade-long acquisition pattern.</li><li>Weighed the deal’s risks, from brand dilution to thin margins, and drew lessons for Indian founders and FMCG companies.</li></ul>
           <p><a class="link" href="https://github.com/singhrajinbox-lab/hul-minimalist-case-study" target="_blank" rel="noopener noreferrer"><svg class="ic ic--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>See the case study and slides on GitHub</a></p>
         </article>
         <article class="card span-4 rv">
+          
+          <p><span class="tag">Simulated dataset</span></p>
+          <h3>Green investment in India (MBA research)</h3>
+          <ul class="points"><li>Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.</li><li>Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).</li><li>Recommended simpler disclosures and standard green labelling to close the awareness gap.</li></ul>
+          <p><a class="link" href="https://github.com/singhrajinbox-lab/green-investment-project" target="_blank" rel="noopener noreferrer"><svg class="ic ic--github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Read the research on GitHub</a></p>
+        </article>
+        <article class="card span-4 rv">
+          
           <p><span class="tag">Client work</span></p>
           <h3>Email automation agent</h3>
           <ul class="points"><li>Built an AI agent for an NLP coach to automate outreach and book meetings with IT-sector clients.</li><li>Linked Apollo.io and Instantly through n8n, with Claude AI and ChatGPT supporting the content.</li><li>Used NotebookLM and Perplexity Deep Research for background research.</li></ul>
           
         </article>
         <article class="card span-4 rv">
+          
           <p><span class="tag">Client work</span></p>
           <h3>Customer profiles and AI agents</h3>
           <ul class="points"><li>Created Ideal Customer Profiles for an Australian company to support better-matched pitches.</li><li>Built custom GPT and Gemini agents for prompts, email writing and marketing content.</li><li>Applied prompt engineering to keep agent outputs consistent and ready to use.</li></ul>

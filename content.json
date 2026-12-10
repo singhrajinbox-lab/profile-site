@@ -181,17 +181,6 @@
     "headingMuted": "Research, case studies and automation.",
     "items": [
       {
-        "title": "Green investment in India (MBA research)",
-        "tag": "Simulated dataset",
-        "link": "https://github.com/singhrajinbox-lab/green-investment-project",
-        "linkLabel": "Read the research on GitHub",
-        "points": [
-          "Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.",
-          "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
-          "Recommended simpler disclosures and standard green labelling to close the awareness gap."
-        ]
-      },
-      {
         "title": "Mastercard: The Invisible Empire (case study)",
         "tag": "Business case study",
         "link": "https://github.com/singhrajinbox-lab/mastercard-case-study",
@@ -200,7 +189,9 @@
           "Analysed how Mastercard earns $32.8B a year without owning a bank, using the four-party payment network model.",
           "Broke down 2025 revenue: 59% payment network, 41% value-added services, and a 46% net margin.",
           "Mapped transaction flow, security layers and strategic risks such as fee regulation and UPI-style real-time payments."
-        ]
+        ],
+        "image": "assets/img/case-mastercard.webp",
+        "imageAlt": "Cover slide of the Mastercard case study, The Invisible Empire"
       },
       {
         "title": "JPMorgan: Built in the Storm (case study)",
@@ -211,7 +202,9 @@
           "Analysed how JPMorgan stayed profitable through 2008 while running at 13x leverage against Bear Stearns’ 33x.",
           "Broke down the Bear Stearns and Washington Mutual deals, including how JPMorgan valued WaMu at $4B and paid $1.9B.",
           "Drew lessons for Indian banks from IL&FS, the Yes Bank rescue and HDFC Bank’s 19.7% capital buffer."
-        ]
+        ],
+        "image": "assets/img/case-jpmorgan.webp",
+        "imageAlt": "Cover slide of the JPMorgan case study, Built in the Storm, over the Manhattan skyline"
       },
       {
         "title": "HUL × Minimalist: A Maximalist Bet (case study)",
@@ -222,6 +215,19 @@
           "Analysed why HUL paid ₹2,955 crore for 90.5% of D2C skincare brand Minimalist, about 8.5× its FY24 revenue.",
           "Traced Minimalist’s growth from ₹184 crore to ₹690 crore in three years and HUL’s decade-long acquisition pattern.",
           "Weighed the deal’s risks, from brand dilution to thin margins, and drew lessons for Indian founders and FMCG companies."
+        ],
+        "image": "assets/img/case-hul-minimalist.webp",
+        "imageAlt": "Cover slide of the HUL and Minimalist case study, A Maximalist Bet on Minimalist"
+      },
+      {
+        "title": "Green investment in India (MBA research)",
+        "tag": "Simulated dataset",
+        "link": "https://github.com/singhrajinbox-lab/green-investment-project",
+        "linkLabel": "Read the research on GitHub",
+        "points": [
+          "Tested whether awareness of green bonds and ESG funds drives retail investors’ willingness to invest.",
+          "Analysed a simulated dataset of 120 retail investors using correlation, regression, chi-square and ANOVA. In this simulated data, awareness was strongly linked to willingness to invest (r = 0.78).",
+          "Recommended simpler disclosures and standard green labelling to close the awareness gap."
         ]
       },
       {

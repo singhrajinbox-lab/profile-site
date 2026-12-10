@@ -69,6 +69,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
   .points { margin: 0; padding-left: 1.1em; display: grid; gap: var(--s-2); }
   .points li { font-size: var(--t-body); line-height: 1.6; }
   .tag { font-size: var(--t-label); font-weight: 600; color: var(--muted); }
+  .card__cover { display: block; width: calc(100% + 2 * var(--c-pad, 24px)); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: calc(-1 * var(--c-pad, 24px)) calc(-1 * var(--c-pad, 24px)) var(--s-4, 16px); border-radius: var(--c-r, 20px) var(--c-r, 20px) 0 0; border-bottom: 1px solid var(--line); }
   @media (max-width: 359px) { header.nav .nav__bar > .nav__actions { display: none; } header.nav .nav__bar > .nav__toggle { margin-left: auto !important; } }
   .points { list-style: disc; }
   @media (max-width: 639px) {
@@ -249,6 +250,7 @@ ${s.url ? `<link rel="canonical" href="${e(s.url)}">` : '<!-- canonical: set "ur
       ${head('projects', c.projects.heading, c.projects.headingMuted)}
       <div class="grid">${c.projects.items.map(x => `
         <article class="card span-4 rv">
+          ${x.image ? `<img class="card__cover" src="${e(x.image)}" alt="${e(x.imageAlt || '')}" width="960" height="540" loading="lazy" decoding="async">` : ''}
           <p><span class="tag">${e(x.tag)}</span></p>
           <h3>${e(x.title)}</h3>
           ${x.points ? `<ul class="points">${x.points.map(t => `<li>${e(t)}</li>`).join('')}</ul>` : `<p>${e(x.text)}</p>`}
