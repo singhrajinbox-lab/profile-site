@@ -177,7 +177,7 @@
     ]
   },
   "projects": {
-    "heading": "5 projects.",
+    "heading": "6 projects.",
     "headingMuted": "Research, case studies and automation.",
     "items": [
       {
@@ -211,6 +211,17 @@
           "Analysed how JPMorgan stayed profitable through 2008 while running at 13x leverage against Bear Stearns’ 33x.",
           "Broke down the Bear Stearns and Washington Mutual deals, including how JPMorgan valued WaMu at $4B and paid $1.9B.",
           "Drew lessons for Indian banks from IL&FS, the Yes Bank rescue and HDFC Bank’s 19.7% capital buffer."
+        ]
+      },
+      {
+        "title": "HUL × Minimalist: A Maximalist Bet (case study)",
+        "tag": "MBA case study",
+        "link": "https://github.com/singhrajinbox-lab/hul-minimalist-case-study",
+        "linkLabel": "See the case study and slides on GitHub",
+        "points": [
+          "Analysed why HUL paid ₹2,955 crore for 90.5% of D2C skincare brand Minimalist, about 8.5× its FY24 revenue.",
+          "Traced Minimalist’s growth from ₹184 crore to ₹690 crore in three years and HUL’s decade-long acquisition pattern.",
+          "Weighed the deal’s risks, from brand dilution to thin margins, and drew lessons for Indian founders and FMCG companies."
         ]
       },
       {
